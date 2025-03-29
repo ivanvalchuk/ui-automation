@@ -26,6 +26,7 @@ jobs:
     - name: Run your tests
       run: |
         pip install allure-pytest
+        pytest
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:
