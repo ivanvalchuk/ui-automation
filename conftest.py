@@ -50,7 +50,6 @@ def mobile_app(get_playwright, get_browser, request):
     if os.environ['PWBROWSER'] == 'firefox':
         pytest.skip()
     base_url = request.config.getini('base_url')
-    # device = request.config.getoption('--device')
     device = request.param
     device_config = get_playwright.devices.get(device)
 
@@ -82,7 +81,4 @@ def make_screenshots(request):
                               attachment_type=allure.attachment_type.PNG)
 
 def pytest_addoption(parser):
-    # parser.addoption('--device', action ='store', default= '')
-    # parser.addoption('--browser', action ='store', default= 'chromium')
-    # parser.addini('base_url', help = "base url of the site under test")
     parser.addini('headless', help = "run browser in headless mode")

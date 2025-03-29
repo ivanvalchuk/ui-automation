@@ -8,7 +8,6 @@ def test_accept_cookies(mobile_app):
 
 @mark.mobile
 @allure.title("Check Founders' section => check if all 3 founders' names are displayed")
-# @mark.test_mobile(1)
 def test_founders(mobile_app):
     mobile_app.click_button("Open Main Navigation")
     mobile_app.click_button("Expand About Us")
