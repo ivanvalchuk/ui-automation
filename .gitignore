@@ -1,6 +1,6 @@
 # ignore directories:
 __pycache__/
-# report/
+report/
 # ignore files:
 report.html
 style.css
