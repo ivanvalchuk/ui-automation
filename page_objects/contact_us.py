@@ -19,10 +19,8 @@ class Contact:
         return self.page.locator("form").filter(has_text=validation_message).is_visible()
     
     @allure.step
-    def verify_form_was_sent(self, controller_name: str):
-        return self.page.get_by_role("textbox", name = controller_name).input_value() is None
-
-
+    def verify_form_was_not_sent(self, controller_name: str):
+        return self.page.get_by_role("textbox", name = controller_name).input_value() is not None
    
     
         

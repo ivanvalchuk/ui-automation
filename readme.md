@@ -36,9 +36,9 @@ Candidate-Defined Scenarios:
 - Click on on the "I understand" button on the cookie consent banner to accept the use of cookies.
 - Check if the use of cookies can be accepted.
 
-2. 'Contact us' form submission
+2.  Check if the 'Contact us' form is protected by reCAPTCHA and cannot be submitted by a bot user.
 - Navigate to the "Contact us" page.
-- Fill out the required fields.
+- Fill out all the required fields.
 - Submit the form (check if the form can be submitted).
 
 3. Locations

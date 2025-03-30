@@ -45,7 +45,7 @@ def test_invalid_input(desktop_app):
         assert desktop_app.contact_us.verify_correct_error_message(validation_message)
 
 @mark.desktop
-@allure.title("Check 'Contact us' form submission")
+@allure.title("Check if the 'Contact us' form is protected by reCAPTCHA and cannot be submitted by a bot user")
 def test_submit_contact_form(desktop_app):
     desktop_app.navigate_to_footer('Contact Us')
     desktop_app.contact_us.fill_text("First Name*", "John")
@@ -54,9 +54,9 @@ def test_submit_contact_form(desktop_app):
     desktop_app.contact_us.fill_text("Phone Number", "+48513000333")
     desktop_app.contact_us.fill_text("Your Message*", "This is a test, please disregard!")
     desktop_app.click_button('Submit')
-    controller_names = "First Name*", "Last Name*", "E-mail Address*", "Your Message*"
+    controller_names = "First Name*", "Last Name*", "E-mail Address*", "Phone Number", "Your Message*"
     for controller_name in controller_names:
-        assert desktop_app.contact_us.verify_form_was_sent(controller_name)
+        assert desktop_app.contact_us.verify_form_was_not_sent(controller_name)
 
 @mark.desktop
 @allure.title("Check locations => check if all primary offices are displayed")

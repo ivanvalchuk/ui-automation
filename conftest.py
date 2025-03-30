@@ -14,7 +14,7 @@ def get_playwright():
 @fixture(scope= 'session', params= ['chromium'], ids=['chromium'])
 # @fixture(scope= 'session', params= ['chromium', 'firefox', 'webkit'], ids=['chromium', 'firefox', 'webkit'])
 def get_browser(get_playwright, request):
-    # browser = ' '.join(request.config.getoption('--browser'))
+    
     browser = request.param
     os.environ['PWBROWSER']=browser
     headless = request.config.getini('headless')
@@ -79,6 +79,8 @@ def make_screenshots(request):
                 allure.attach(body=arg.page.screenshot(),
                               name='screenshot',
                               attachment_type=allure.attachment_type.PNG)
+
+
 
 def pytest_addoption(parser):
     parser.addini('headless', help = "run browser in headless mode")

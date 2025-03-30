@@ -5,6 +5,7 @@ from pytest import mark
 @allure.title("Accept the use of cookies")
 def test_accept_cookies(mobile_app):
     mobile_app.click_button("Accept cookies")
+    assert mobile_app.check_cookie_banner_not_exists()
 
 @mark.mobile
 @allure.title("Check Founders' section => check if all 3 founders' names are displayed")
@@ -45,7 +46,7 @@ def test_invalid_input(mobile_app):
         assert mobile_app.contact_us.verify_correct_error_message(validation_message)
 
 @mark.mobile
-@allure.title("Check 'Contact us' form submission")
+@allure.title("Check if the 'Contact us' form is protected by reCAPTCHA and cannot be submitted by a bot user")
 def test_submit_contact_form(mobile_app):
     mobile_app.navigate_to_footer('Contact us')
     mobile_app.contact_us.fill_text("First Name*", "John")
@@ -54,9 +55,9 @@ def test_submit_contact_form(mobile_app):
     mobile_app.contact_us.fill_text("Phone Number", "+48513000333")
     mobile_app.contact_us.fill_text("Your Message*", "This is a test, please disregard!")
     mobile_app.click_button('Submit')
-    controller_names = "First Name*", "Last Name*", "E-mail Address*", "Your Message*"
+    controller_names = "First Name*", "Last Name*", "E-mail Address*", "Phone Number", "Your Message*"
     for controller_name in controller_names:
-        assert mobile_app.contact_us.verify_form_was_sent(controller_name)
+        assert mobile_app.contact_us.verify_form_was_not_sent(controller_name)
 
 @mark.mobile
 @allure.title("Check locations => check if all 3 primary offices are displayed")
