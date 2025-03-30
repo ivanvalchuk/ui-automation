@@ -1,4 +1,4 @@
-### The test cases have been automated using Playwright and Pytest. Below are the instructions on how to install the required libraries and run tests.
+## The test cases have been automated using Playwright and Pytest. Below are the instructions on how to install the required libraries and run tests.
 
 ### Installation instructions
 1. Download the latest Python version from https://www.python.org/downloads and install it (if not installed).
