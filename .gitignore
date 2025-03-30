@@ -3,4 +3,3 @@ __pycache__/
 report/
 # ignore files:
 report.html
-style.css
