@@ -23,7 +23,7 @@ can be done in the "./conftest" file by adding them to the params of the corresp
 ### How to set up reporting
 1. Install the plugin for Alure reporting using "pip install allure-pytest".
 2. Install Allure via "brew install allure" for Mac or check https://allurereport.org/docs/install for other operating systems.
-3. "cd" to the folder "ui-automation-task" and go to "tests".
+3. "cd" to the folder "ui-automation-task".
 4. Run the command for generating the report: "allure serve report".
 
 ### The tests are also run on each push and pull request to the respository in GitHub, which is configured in "playwright.yml" as part of the ".github/workflows" folder.
