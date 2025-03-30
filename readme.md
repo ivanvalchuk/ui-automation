@@ -1,4 +1,4 @@
-## The test cases have been automated using Playwright and Pytest. Below are the instructions on how to install the required libraries and run tests.
+### The test cases have been automated using Playwright and Pytest. Below are the instructions on how to install the required libraries and run tests.
 
 ### Installation instructions
 1. Download the latest Python version from https://www.python.org/downloads and install it (if not installed).
@@ -27,5 +27,4 @@ can be done in the "./conftest" file by adding them to the params of the corresp
 4. Run the command for generating the report: "allure serve report".
 
 #### The screenshots of the test report can be seen in the "./test-results" folder as a reference.
-
 #### The tests are also run on each push and pull request to the respository in GitHub, which is configured in "playwright.yml" as part of the ".github/workflows" folder.
