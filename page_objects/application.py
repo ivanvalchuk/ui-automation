@@ -40,6 +40,10 @@ class App:
     @allure.step
     def click_button(self, button: str):
         self.page.get_by_role("button", name = button).click()
+    
+    @allure.step
+    def check_cookie_banner_not_exists(self):
+        return self.page.locator('css=.CookieConsent').is_visible() is False
         
     def close(self):
         self.page.close()   

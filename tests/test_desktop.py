@@ -6,6 +6,7 @@ from pytest import mark
 @allure.title("Accept the use of cookies")
 def test_accept_cookies(desktop_app):
   desktop_app.click_button("Accept cookies")
+  assert desktop_app.check_cookie_banner_not_exists()
 
 @mark.desktop
 @allure.title("Check Founders' section => check if all 3 founders' names are displayed")
