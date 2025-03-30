@@ -30,4 +30,4 @@ can be done in the "./conftest" file by adding them to the params of the corresp
 The tests are also run on each push and pull request to the respository in GitHub, which is configured in "playwright.yml" as part of the ".github/workflows" folder. A generated html report can be found under the "Actions" tab at https://github.com/ivanvalchuk/ui-automation-task 
 Click on a corresponding workflow run to see the details.
 
-#### The screenshots of the found issues recorded in test report can be found in the "./test-results" folder for reference purposes.
+#### The screenshots of the found issues recorded in test report can be found in the "./test_results" folder for reference purposes.
