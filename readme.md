@@ -26,6 +26,6 @@ can be done in the "./conftest" file by adding them to the params of the corresp
 3. "cd" to the folder "ui-automation-task".
 4. Run the command for generating the report: "allure serve report".
 
-### The screenshots of the test report can be seen in the "./test-results" folder as a reference.
+#### The screenshots of the test report can be seen in the "./test-results" folder as a reference.
 
-### The tests are also run on each push and pull request to the respository in GitHub, which is configured in "playwright.yml" as part of the ".github/workflows" folder.
+#### The tests are also run on each push and pull request to the respository in GitHub, which is configured in "playwright.yml" as part of the ".github/workflows" folder.
