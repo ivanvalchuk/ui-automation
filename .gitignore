@@ -2,4 +2,6 @@
 __pycache__/
 report/
 # ignore files:
-report.html
+settings.json
+# report.html
+# style.css
