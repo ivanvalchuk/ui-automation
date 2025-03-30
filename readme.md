@@ -20,6 +20,32 @@
 By default, the tests are run in the 'headless' mode and on Chromium browser on Desktop and iPhone 15. In order to change to the 'headed'  mode, please change this in "./pytest.ini" by setting 'headless' to 'False'. Adding support for other browsers (Firefox, Webkit)
 can be done in the "./conftest" file by adding them to the params of the corresponding fixtures, e.g. params = ['firefox', 'webkit', 'Galaxy S9'], params = ['iPhone 14', 'Pixel 7'].
 
+### Automated test scenarios:
+
+1. Founders 
+- Hover over “About us” and go to “Leadership”.
+- Check Founders' section (check if all 3 founders names are displayed).
+
+2. Contact Form Validation
+- Check that required fields trigger validation errors.
+- Test invalid inputs (e.g. wrong email format) and verify correct error messages.
+
+Candidate-Defined Scenarios:
+
+1. Consent to use of cookies
+- Click on on the "I understand" button on the cookie consent banner to accept the use of cookies.
+- Check if the use of cookies can be accepted.
+
+2. 'Contact us' form submission
+- Navigate to the "Contact us" page.
+- Fill out the required fields.
+- Submit the form (check if the form can be submitted).
+
+3. Locations
+- Hover over “About us” and go to “Locations”.
+- Check Primary offices' section (check if all primary offices are displayed).
+
+
 ### How to set up reporting
 1. Install the plugin for Allure reporting using "pip install allure-pytest".
 2. Install Allure via "brew install allure" for Mac or check https://allurereport.org/docs/install for other operating systems.

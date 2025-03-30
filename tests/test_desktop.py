@@ -9,7 +9,6 @@ def test_accept_cookies(desktop_app):
 
 @mark.desktop
 @allure.title("Check Founders' section => check if all 3 founders' names are displayed")
-# @mark.test_desktop(1)
 def test_founders(desktop_app):
     founder_names = "Dmitry Balyasny", "Taylor O'Malley", "Scott Schroeder"
     desktop_app.hover_over('About us')
@@ -59,7 +58,7 @@ def test_submit_contact_form(desktop_app):
         assert desktop_app.contact_us.verify_form_was_sent(controller_name)
 
 @mark.desktop
-@allure.title("Check locations => check if all 3 primary offices are displayed")
+@allure.title("Check locations => check if all primary offices are displayed")
 def test_primary_offices(desktop_app):
     desktop_app.hover_over('About us')
     desktop_app.navigate_to_menu('Locations')
