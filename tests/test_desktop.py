@@ -51,6 +51,7 @@ def test_submit_contact_form(desktop_app):
     desktop_app.contact_us.fill_text("First Name*", "John")
     desktop_app.contact_us.fill_text("Last Name*", "Smith")
     desktop_app.contact_us.fill_text("E-mail Address*", "test@test.com")
+    desktop_app.contact_us.fill_text("Phone Number", "+48513000333")
     desktop_app.contact_us.fill_text("Your Message*", "This is a test, please disregard!")
     desktop_app.click_button('Submit')
     controller_names = "First Name*", "Last Name*", "E-mail Address*", "Your Message*"
