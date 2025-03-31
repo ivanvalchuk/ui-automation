@@ -40,6 +40,10 @@ class App:
     @allure.step
     def click_button(self, button: str):
         self.page.get_by_role("button", name = button).click()
+
+    @allure.step
+    def wait_for_load_state(self):
+        self.page.wait_for_load_state()
     
     @allure.step
     def check_cookie_banner_not_exists(self):

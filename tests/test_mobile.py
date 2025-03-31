@@ -22,6 +22,9 @@ def test_founders(mobile_app):
 @allure.title("Check 'Contact us' form => check required fields trigger validation errors")
 def test_validation(mobile_app):
     mobile_app.navigate_to_footer('Contact us')
+    #This is needed because of the poor hydration of the page. 
+    #This means that the button is already shown while it is not yet ready to be clicked.
+    mobile_app.wait_for_load_state()
      #Trigger errors on the form
     mobile_app.click_button('Submit')
     validation_messages = "^First Name\*This field is required$", "^Last Name\*This field is required$", "^E-mail Address\*This field is required$",
@@ -39,7 +42,7 @@ def test_invalid_input(mobile_app):
     mobile_app.contact_us.fill_text("Phone Number", "abcdef")
     mobile_app.contact_us.fill_text("Your Message*", "Hello there!")
     mobile_app.click_button('Submit')
-    #changing to the wrong email address
+    #Change to the wrong email address
     mobile_app.contact_us.fill_text("E-mail Address*", "ivan.valchukgmail.com")
     validation_messages = "Invalid e-mail address", "Invalid phone number"
     for validation_message in validation_messages:
