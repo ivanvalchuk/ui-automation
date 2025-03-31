@@ -1,0 +1,164 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.3.3"
+        },
+        "summary": {
+            "tests": 12,
+            "passed": 12,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1743459405.4174552,
+            "stop": 1743459418.198578
+        },
+        "tests": [
+            {
+                "name": "tests/test_desktop.py::test_accept_cookies",
+                "status": "passed",
+                "duration": 3.116053625009954,
+                "start": 1743459405.437398,
+                "stop": 1743459408.553803,
+                "retries": 0,
+                "file_path": "tests/test_desktop.py",
+                "tags": [
+                    "desktop"
+                ]
+            },
+            {
+                "name": "tests/test_desktop.py::test_founders",
+                "status": "passed",
+                "duration": 1.417849000019487,
+                "start": 1743459408.554196,
+                "stop": 1743459409.972254,
+                "retries": 0,
+                "file_path": "tests/test_desktop.py",
+                "tags": [
+                    "desktop"
+                ]
+            },
+            {
+                "name": "tests/test_desktop.py::test_validation",
+                "status": "passed",
+                "duration": 0.8687500000232831,
+                "start": 1743459409.972745,
+                "stop": 1743459410.841697,
+                "retries": 0,
+                "file_path": "tests/test_desktop.py",
+                "tags": [
+                    "desktop"
+                ]
+            },
+            {
+                "name": "tests/test_desktop.py::test_invalid_input",
+                "status": "passed",
+                "duration": 0.14624466694658622,
+                "start": 1743459410.8422122,
+                "stop": 1743459410.988598,
+                "retries": 0,
+                "file_path": "tests/test_desktop.py",
+                "tags": [
+                    "desktop"
+                ]
+            },
+            {
+                "name": "tests/test_desktop.py::test_submit_contact_form",
+                "status": "passed",
+                "duration": 0.11377600097330287,
+                "start": 1743459410.989096,
+                "stop": 1743459411.103009,
+                "retries": 0,
+                "file_path": "tests/test_desktop.py",
+                "tags": [
+                    "desktop"
+                ]
+            },
+            {
+                "name": "tests/test_desktop.py::test_primary_offices",
+                "status": "passed",
+                "duration": 1.9254345839726739,
+                "start": 1743459411.103466,
+                "stop": 1743459413.029073,
+                "retries": 0,
+                "file_path": "tests/test_desktop.py",
+                "tags": [
+                    "desktop"
+                ]
+            },
+            {
+                "name": "tests/test_mobile.py::test_accept_cookies",
+                "status": "passed",
+                "duration": 2.6070021670893766,
+                "start": 1743459413.029711,
+                "stop": 1743459415.636916,
+                "retries": 0,
+                "file_path": "tests/test_mobile.py",
+                "tags": [
+                    "mobile"
+                ]
+            },
+            {
+                "name": "tests/test_mobile.py::test_founders",
+                "status": "passed",
+                "duration": 1.0254975420539267,
+                "start": 1743459415.637275,
+                "stop": 1743459416.6629288,
+                "retries": 0,
+                "file_path": "tests/test_mobile.py",
+                "tags": [
+                    "mobile"
+                ]
+            },
+            {
+                "name": "tests/test_mobile.py::test_validation",
+                "status": "passed",
+                "duration": 0.6574816660140641,
+                "start": 1743459416.663361,
+                "stop": 1743459417.321056,
+                "retries": 0,
+                "file_path": "tests/test_mobile.py",
+                "tags": [
+                    "mobile"
+                ]
+            },
+            {
+                "name": "tests/test_mobile.py::test_invalid_input",
+                "status": "passed",
+                "duration": 0.09682441700715572,
+                "start": 1743459417.321471,
+                "stop": 1743459417.418457,
+                "retries": 0,
+                "file_path": "tests/test_mobile.py",
+                "tags": [
+                    "mobile"
+                ]
+            },
+            {
+                "name": "tests/test_mobile.py::test_submit_contact_form",
+                "status": "passed",
+                "duration": 0.10773629101458937,
+                "start": 1743459417.4189591,
+                "stop": 1743459417.5268328,
+                "retries": 0,
+                "file_path": "tests/test_mobile.py",
+                "tags": [
+                    "mobile"
+                ]
+            },
+            {
+                "name": "tests/test_mobile.py::test_primary_offices",
+                "status": "passed",
+                "duration": 0.6706219590269029,
+                "start": 1743459417.527338,
+                "stop": 1743459418.198092,
+                "retries": 0,
+                "file_path": "tests/test_mobile.py",
+                "tags": [
+                    "mobile"
+                ]
+            }
+        ]
+    }
+}
