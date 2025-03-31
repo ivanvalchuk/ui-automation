@@ -4,5 +4,6 @@ report/
 
 # ignore files:
 settings.json
+report.json
 report.html
 style.css
